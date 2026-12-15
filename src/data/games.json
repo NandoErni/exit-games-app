@@ -36,6 +36,14 @@
     "bgg_url": "https://boardgamegeek.com/boardgame/298281"
   },
   {
+    "id": 485816,
+    "type": "game",
+    "title": "EXIT: Das Spiel Pocket – Das Geheimnis der Premiere",
+    "year": 2027,
+    "difficulty": 0,
+    "bgg_url": "https://boardgamegeek.com/boardgame/485816"
+  },
+  {
     "id": 437214,
     "type": "game",
     "title": "EXIT: Das Spiel – Abenteuer auf Catan",
@@ -106,6 +114,14 @@
     "image": "https://cf.geekdo-images.com/nNVkEVfayrcrfOzFs_14Bw__original/img/xNfizYi4f6A9VbmPO2FDZ_Gk-wM=/0x0/filters:format(jpeg)/pic6632318.jpg",
     "difficulty": 1.8333,
     "bgg_url": "https://boardgamegeek.com/boardgame/343322"
+  },
+  {
+    "id": 485820,
+    "type": "game",
+    "title": "EXIT: Das Spiel – Das Barcelona-Mosaik",
+    "year": 2027,
+    "difficulty": 0,
+    "bgg_url": "https://boardgamegeek.com/boardgame/485820"
   },
   {
     "id": 203417,
@@ -387,6 +403,14 @@
     "bgg_url": "https://boardgamegeek.com/boardgame/203420"
   },
   {
+    "id": 485819,
+    "type": "game",
+    "title": "EXIT: Das Spiel – Famil: Das rätselhafte Dino-Ei",
+    "year": 2027,
+    "difficulty": 0,
+    "bgg_url": "https://boardgamegeek.com/boardgame/485819"
+  },
+  {
     "id": 446885,
     "type": "game",
     "title": "EXIT: Das Spiel – Family: Backstage Boys/Jahrmarkt im Dunkeln",
@@ -420,6 +444,14 @@
     "year": 2026,
     "difficulty": 0,
     "bgg_url": "https://boardgamegeek.com/boardgame/475427"
+  },
+  {
+    "id": 485818,
+    "type": "game",
+    "title": "EXIT: Das Spiel – Kids: DC Justice League – Heldenhafter Rätselspaß",
+    "year": 2027,
+    "difficulty": 0,
+    "bgg_url": "https://boardgamegeek.com/boardgame/485818"
   },
   {
     "id": 406314,
@@ -456,6 +488,14 @@
     "image": "https://cf.geekdo-images.com/6YxCIdrBip5DtCZCFVdQsw__original/img/PDjhPYYIJ8E8QrZzKN5SNr1601Q=/0x0/filters:format(jpeg)/pic6630219.jpg",
     "difficulty": 2.2581,
     "bgg_url": "https://boardgamegeek.com/boardgame/341573"
+  },
+  {
+    "id": 485817,
+    "type": "game",
+    "title": "EXIT: Das Spiel – Versschwunden im Wunderland",
+    "year": 2027,
+    "difficulty": 0,
+    "bgg_url": "https://boardgamegeek.com/boardgame/485817"
   },
   {
     "id": 449213,
